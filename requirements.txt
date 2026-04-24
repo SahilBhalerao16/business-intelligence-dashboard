@@ -1,0 +1,10 @@
+pandas>=2.1
+numpy>=1.26
+faker>=24.0
+sqlalchemy>=2.0
+streamlit>=1.30
+plotly>=5.18
+matplotlib>=3.8
+seaborn>=0.13
+jupyter>=1.0
+openpyxl>=3.1
